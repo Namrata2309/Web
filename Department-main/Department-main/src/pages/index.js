@@ -1,0 +1,13 @@
+export { default as AboutDepartment } from './AboutDepartment';
+export { default as VisionMission } from './VisionMission';
+export { default as Achievements } from './Achievements';
+export { default as Events } from './Events';
+export { default as Laboratories } from './Laboratories';
+export { default as Staff } from './Staff';
+export { default as StudentOrg } from './StudentOrg';
+export { default as Gallery } from './Gallery';
+export { default as ToppersList } from './ToppersList';
+export { default as LearningMaterial } from './LearningMaterial';
+export { default as Timetable } from './Timetable';
+export { default as Syllabus } from './Syllabus';
+export { default as ResultAnalysis } from './ResultAnalysis';
